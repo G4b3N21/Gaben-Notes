@@ -1,15 +1,13 @@
 {
   "name": "Gaben Notes",
-  "short_name": "Gaben Notes",
+  "short_name": "Notes",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#121214",
   "theme_color": "#121214",
   "icons": [
-    {
-      "src": "ikon.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg"
-    }
+    { "src": "ikon.jpg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "ikon.jpg", "sizes": "512x512", "type": "image/jpeg" }
   ]
 }
